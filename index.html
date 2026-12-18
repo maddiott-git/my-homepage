@@ -2,7 +2,8 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>if(/Barcelona|Instagram|FBAN|FBAV|FB_IAB/i.test(navigator.userAgent))document.documentElement.classList.add("inapp")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>매디엇의 북학일기</title>
 <meta name="claude:search" content="매디엇(Maddiott)의 북학일기는 남편, 직장인, 블로거, 작가라는 네 가지 모습으로 일상과 여행을 기록하는 개인 웹사이트입니다. 소개, 외교사 연표로 가는 링크, 연락 구간으로 이루어져 있고, 짙은 네이비 배경에 사진과 짧은 글이 엇갈려 놓입니다. 개인 블로그 허브, 포트폴리오, 링크 모음 페이지와 비슷합니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -170,6 +171,9 @@ dialog form button:hover{border-color:var(--brass);color:var(--brass)}
   .hero .by,.hero h1,.hero-foot{animation:none}
   .entry img{transition:none}
 }
+:root.inapp{padding-top:0;padding-bottom:0}
+html.inapp{scroll-padding-top:72px}
+.inapp .topbar,.inapp #bar{top:0}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
